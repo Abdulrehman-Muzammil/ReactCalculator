@@ -1,0 +1,64 @@
+*{
+  padding :0%;
+  margin: 0px;
+  box-sizing: border-box;
+}
+body{
+  background-color: black;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.calculator{
+  width: 400px;
+  color: black;
+  margin: auto;
+  background-color: azure;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border-radius: 5px;
+  box-shadow: 1px 1px  5px rgba(255, 255, 255, 0.685);
+}
+.calculator_display{
+  padding: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.calculator_display input{
+  padding: 10px;
+  width: 85%;
+  font-size: 17px;
+  border-radius: 5px;
+box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.274);
+background-color: transparent;
+border: 1px solid black;
+color: black;
+  outline: none;
+}
+.calculator_inputs{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 10px;
+  gap: 10px;
+}
+
+.Calculator_input{
+  cursor: pointer;
+border: 1px solid black;
+border-radius: 5px;
+box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.274);
+  width: 25%;
+  padding: 10px;
+  font-size: 20px;
+  font-weight: 700;
+  text-align: center;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
